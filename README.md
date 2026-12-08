@@ -14,4 +14,4 @@
 
 ## 参考仓库
 
-`/home/poweruser/huoshangbing/c/oliver/tosding/github/motty` —— 只读参考，不复制代码。
+`github/motty` —— 只读参考，不复制代码。
