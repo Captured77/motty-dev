@@ -9,10 +9,13 @@ fmt:
 	gofmt -l -w .
 
 vet:
-	go-vet ./..
+	go vet ./...
 
 test:
-	go test -race ./..
+	go test ./...
+
+test-race:
+	go test -race ./...
 
 bench:
 	go test -bench=. -benchmem ./...

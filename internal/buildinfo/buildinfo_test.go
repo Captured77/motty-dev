@@ -12,7 +12,7 @@ func TestStringHasNamePrefix(t *testing.T) {
 	}
 }
 
-func TestStringUsersVersion(t *testing.T) {
+func TestStringUsesVersion(t *testing.T) {
 	old := Version
 	Version = "v0.1.0-test"
 

@@ -34,10 +34,8 @@ go.work.sum
 # .vscode/
 /bin/
 /dist/
-*.out
 coverage.html
 
-/bin/
 /dist/
 *.out
 coverage.html
